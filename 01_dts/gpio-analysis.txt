@@ -1,0 +1,137 @@
+4197-				pins = "PI10";
+4198-				bias-disable;
+4199-				allwinner,drive = <0x01>;
+4200-				phandle = <0x15f>;
+4201-			};
+4202-
+4203-			test_pins@0 {
+4204-				function = "test";
+4205:				pins = "PB9\0PB10";
+4206-				drive-strength = <0x0a>;
+4207-				phandle = <0x33>;
+4208-				bias-pull-up;
+4209-			};
+4210-
+4211-			twi11@1 {
+4212-				function = "gpio_in";
+4213-				pins = "PI4\0PI5";
+--
+4307-				pins = "PB6";
+4308-				bias-disable;
+4309-				allwinner,drive = <0x01>;
+4310-				phandle = <0x14a>;
+4311-			};
+4312-
+4313-			uart7_pins@0 {
+4314-				function = "uart7";
+4315:				pins = "PB11\0PB12\0PB13\0PB14";
+4316-				drive-strength = <0x0a>;
+4317-				phandle = <0x44>;
+4318-			};
+4319-
+4320-			pwm6@1 {
+4321-				function = "gpio_in";
+4322-				pins = "PI15";
+4323-				bias-pull-down;
+--
+4500-				function = "io_disabled";
+4501-				pins = "PD10\0PD11\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19";
+4502-				bias-disable;
+4503-				phandle = <0x131>;
+4504-			};
+4505-
+4506-			uart2_pins@1 {
+4507-				function = "io_disabled";
+4508:				pins = "PB0\0PB1\0PB2\0PB3";
+4509-				drive-strength = <0x0a>;
+4510-				phandle = <0x3d>;
+4511-			};
+4512-
+4513-			sdc0@4 {
+4514-				function = "jtag";
+4515-				pins = "PF0\0PF1\0PF3\0PF5";
+4516-				drive-strength = <0x0a>;
+--
+4596-				function = "mcsi1";
+4597-				pins = "PE5";
+4598-				drive-strength = <0x14>;
+4599-				phandle = <0x9b>;
+4600-			};
+4601-
+4602-			test_pins@1 {
+4603-				function = "gpio_in";
+4604:				pins = "PB9\0PB10";
+4605-				phandle = <0x34>;
+4606-			};
+4607-
+4608-			lvds0@1 {
+4609-				function = "gpio_in";
+4610-				pins = "PD0\0PD1\0PD2\0PD3\0PD4\0PD5\0PD6\0PD7\0PD8\0PD9";
+4611-				phandle = <0x133>;
+4612-			};
+4613-
+4614-			i2s0@5 {
+4615-				function = "io_disabled";
+4616:				pins = "PB4\0PB5\0PB6\0PB7\0PB8";
+4617-				bias-disable;
+4618-				allwinner,drive = <0x01>;
+4619-				phandle = <0x14d>;
+4620-			};
+4621-
+4622-			uart5_pins@1 {
+4623-				function = "io_disabled";
+4624-				pins = [00 00];
+--
+4724-				pins = "PB8";
+4725-				allwinner,drive = <0x01>;
+4726-				bias-pull-down;
+4727-				phandle = <0x14c>;
+4728-			};
+4729-
+4730-			uart7_pins@1 {
+4731-				function = "io_disabled";
+4732:				pins = "PB11\0PB12\0PB13\0PB14";
+4733-				drive-strength = <0x0a>;
+4734-				phandle = <0x45>;
+4735-			};
+4736-
+4737-			spi0@0 {
+4738-				function = "spi0";
+4739-				pins = "PC12\0PC2\0PC4";
+4740-				allwinner,drive = <0x01>;
+--
+4779-			sdc1@1 {
+4780-				function = "gpio_in";
+4781-				pins = "PG0\0PG1\0PG2\0PG3\0PG4\0PG5";
+4782-				phandle = <0xf0>;
+4783-			};
+4784-
+4785-			i2s0@1 {
+4786-				function = "i2s0_bclk";
+4787:				pins = "PB5";
+4788-				bias-disable;
+4789-				allwinner,drive = <0x01>;
+4790-				phandle = <0x149>;
+4791-			};
+4792-
+4793-			pwm6@0 {
+4794-				function = "pwm1_6";
+4795-				pins = "PI15";
+--
+4946-				pins = "PH3\0PH4\0PH5\0PH6";
+4947-				bias-disable;
+4948-				allwinner,drive = <0x01>;
+4949-				phandle = <0x158>;
+4950-			};
+4951-
+4952-			uart2_pins@0 {
+4953-				function = "uart2";
+4954:				pins = "PB0\0PB1\0PB2\0PB3";
+4955-				drive-strength = <0x0a>;
+4956-				phandle = <0x3c>;
+4957-			};
+4958-
+4959-			sdc0@3 {
+4960-				function = "uart0";
+4961-				pins = "PF2\0PF4";
+4962-				drive-strength = <0x0a>;

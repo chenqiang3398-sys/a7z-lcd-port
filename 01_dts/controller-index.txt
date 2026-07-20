@@ -1,0 +1,474 @@
+1389:		spi@2543000 {
+1408:			pinctrl-names = "active\0sleep";
+1416:		spi@2540000 {
+1463:			pinctrl-names = "active\0sleep";
+1472:			pinctrl-names = "active\0sleep";
+1611:			pinctrl-names = "active\0sleep";
+1712:		twi@2519000 {
+1720:			device_type = "twi9";
+1721:			compatible = "allwinner,sunxi-twi-v101";
+1728:		twi@251A000 {
+1736:			device_type = "twi10";
+1737:			compatible = "allwinner,sunxi-twi-v101";
+1762:			pinctrl-names = "active\0sleep";
+1763:			pinctrl-0 = <0x90>;
+1765:			pinctrl-1 = <0x91>;
+1772:		twi@7083000 {
+1773:			pinctrl-names = "default\0sleep";
+1775:			pinctrl-0 = <0x46>;
+1784:			device_type = "s_twi0";
+1785:			compatible = "allwinner,sunxi-twi-v101";
+1786:			pinctrl-1 = <0x47>;
+1791:			twi_drv_used = <0x01>;
+2473:		twi@2516000 {
+2481:			device_type = "twi6";
+2482:			compatible = "allwinner,sunxi-twi-v101";
+2490:			pinctrl-names = "active\0sleep";
+2595:		twi@2513000 {
+2603:			device_type = "twi3";
+2604:			compatible = "allwinner,sunxi-twi-v101";
+2678:		twi@2510000 {
+2686:			device_type = "twi0";
+2687:			compatible = "allwinner,sunxi-twi-v101";
+2781:			pinctrl-names = "default\0sleep";
+2782:			pinctrl-0 = <0x92>;
+2788:			pinctrl-1 = <0x93>;
+2820:			pinctrl-names = "default\0sleep";
+2821:			pinctrl-0 = <0x3a>;
+2828:			pinctrl-1 = <0x3b>;
+2863:			pinctrl-names = "active\0sleep";
+2911:			pinctrl-names = "active\0sleep";
+2946:		pwm@7023000 {
+2972:			pinctrl-names = "active\0sleep";
+2988:			pinctrl-names = "default\0sleep";
+2991:			pinctrl-0 = <0xee 0xef>;
+3003:			pinctrl-1 = <0xf0>;
+3060:			pinctrl-names = "active\0sleep";
+3122:			pinctrl-names = "active\0sleep";
+3281:		spi@2542000 {
+3300:			pinctrl-names = "active\0sleep";
+3308:		pwm@2528000 {
+3397:			pinctrl-names = "active\0sleep";
+3463:		twi@251C000 {
+3471:			device_type = "twi12";
+3472:			compatible = "allwinner,sunxi-twi-v101";
+3544:		twi@7085000 {
+3552:			device_type = "s_twi2";
+3553:			compatible = "allwinner,sunxi-twi-v101";
+3560:		twi@2518000 {
+3568:			device_type = "twi8";
+3569:			compatible = "allwinner,sunxi-twi-v101";
+3609:			pinctrl-names = "active\0sleep";
+3610:			pinctrl-0 = <0x76>;
+3612:			pinctrl-1 = <0x77>;
+3647:		twi@2515000 {
+3655:			device_type = "twi5";
+3656:			compatible = "allwinner,sunxi-twi-v101";
+3709:		pinctrl_test@2000000 {
+3710:			pinctrl-names = "default\0sleep";
+3711:			pinctrl-0 = <0x33>;
+3717:			device_type = "pinctrl-test";
+3718:			compatible = "allwinner,sunxi-pinctrl-test";
+3719:			pinctrl-1 = <0x34>;
+3725:			pinctrl-names = "active\0sleep";
+3726:			pinctrl-0 = <0x84>;
+3728:			pinctrl-1 = <0x85>;
+3735:		twi@2512000 {
+3743:			device_type = "twi2";
+3744:			compatible = "allwinner,sunxi-twi-v101";
+3776:			pinctrl-names = "default\0sleep";
+3777:			pinctrl-0 = <0x42>;
+3785:			pinctrl-1 = <0x43>;
+3873:			pinctrl-names = "default\0sleep";
+3874:			pinctrl-0 = <0x3e>;
+3882:			pinctrl-1 = <0x3f>;
+3892:			pinctrl-names = "default\0sleep";
+3894:			pinctrl-0 = <0x37>;
+3899:			pinctrl-1 = <0x38>;
+3914:			pinctrl-names = "active\0sleep";
+3963:			pinctrl-names = "active\0sleep";
+3972:			pinctrl-names = "active\0sleep";
+3973:			pinctrl-0 = <0x82>;
+3975:			pinctrl-1 = <0x83>;
+3998:			pinctrl-names = "default\0sleep";
+4001:			pinctrl-0 = <0xe3 0xe4 0xe5>;
+4018:			pinctrl-1 = <0xe6>;
+4072:			pinctrl-names = "default\0mmc_1v8\0sleep\0uart_jtag";
+4073:			pinctrl-2 = <0xeb>;
+4075:			pinctrl-0 = <0xe7 0xe8>;
+4091:			pinctrl-3 = <0xec 0xed>;
+4093:			pinctrl-1 = <0xe9 0xea>;
+4128:			pinctrl-names = "active\0sleep";
+4136:		pinctrl@2000000 {
+4142:			compatible = "allwinner,sun60iw2-pinctrl";
+4211:			twi11@1 {
+4239:			twi4@0 {
+4240:				function = "twi7";
+4276:			twi2@1 {
+4297:			twi7@0 {
+4298:				function = "twi7";
+4355:			twi5@1 {
+4361:			spi1@2 {
+4419:			twi0@0 {
+4420:				function = "twi0";
+4471:			spi1@0 {
+4472:				function = "spi1";
+4629:			twi4@1 {
+4702:			twi11@0 {
+4703:				function = "twi11";
+4716:			twi7@1 {
+4764:			twi2@0 {
+4765:				function = "twi2";
+4800:			twi0@1 {
+4827:			twi5@0 {
+4828:				function = "twi5";
+4835:			spi1@1 {
+4836:				function = "spi1";
+5092:		spi@2544000 {
+5131:			pinctrl-names = "active\0sleep";
+5139:		spi@2541000 {
+5141:			pinctrl-names = "default\0sleep";
+5143:			pinctrl-0 = <0x236 0x237>;
+5153:			device_type = "spi1";
+5155:			pinctrl-1 = <0x238>;
+5185:			pinctrl-names = "active\0sleep";
+5215:		pwm@2527000 {
+5230:			pinctrl-names = "active\0sleep";
+5380:			pinctrl-4 = <0x9d>;
+5381:			pinctrl-names = "mclk0-default\0mclk0-sleep\0mclk1-default\0mclk1-sleep\0mclk2-default\0mclk2-sleep";
+5383:			pinctrl-2 = <0x9b>;
+5386:			pinctrl-0 = <0x99>;
+5393:			pinctrl-5 = <0x9e>;
+5394:			pinctrl-3 = <0x9c>;
+5397:			pinctrl-1 = <0x9a>;
+5404:				sensor12_act_twi_addr;
+5406:				sensor12_twi_addr = <0x74>;
+5415:				sensor10_act_twi_addr;
+5421:				sensor10_twi_addr = <0x70>;
+5426:				sensor11_act_twi_addr;
+5430:				sensor11_twi_addr = <0x72>;
+5438:				pinctrl-names = "default\0sleep";
+5440:				pinctrl-0 = <0xa1>;
+5443:				pinctrl-1 = <0xa2>;
+5475:				sensor00_twi_addr = <0x60>;
+5477:				sensor01_act_twi_addr = <0x18>;
+5480:				sensor01_twi_addr = <0x62>;
+5484:				sensor02_act_twi_addr = <0x18>;
+5490:				sensor02_twi_addr = <0x64>;
+5499:				sensor00_act_twi_addr = <0x18>;
+5582:				pinctrl-names = "mipi0-default\0mipi0-sleep";
+5584:				pinctrl-0 = <0xa3>;
+5587:				pinctrl-1 = <0xa4>;
+5704:				pinctrl-names = "default\0sleep";
+5706:				pinctrl-0 = <0x9f>;
+5709:				pinctrl-1 = <0xa0>;
+5868:				pinctrl-names = "mipi2-default\0mipi2-sleep";
+5870:				pinctrl-0 = <0xa7>;
+5872:				pinctrl-1 = <0xa8>;
+5978:				pinctrl-names = "default\0sleep";
+6086:				pinctrl-names = "mipi1-default\0mipi1-sleep";
+6088:				pinctrl-0 = <0xa5>;
+6090:				pinctrl-1 = <0xa6>;
+6131:				sensor2_twi_cci_id = <0x03>;
+6142:				sensor2_twi_addr = <0x6c>;
+6151:				sensor1_twi_cci_id = <0x03>;
+6167:				sensor1_twi_addr = <0x6c>;
+6206:				sensor0_twi_addr = <0x78>;
+6218:				sensor0_twi_cci_id = <0x02>;
+6346:			pinctrl-names = "active\0sleep";
+6379:			pinctrl-names = "active\0sleep";
+6387:		twi@251B000 {
+6395:			device_type = "twi11";
+6396:			compatible = "allwinner,sunxi-twi-v101";
+6404:			pinctrl-names = "default\0sleep";
+6406:			pinctrl-0 = <0x44>;
+6413:			pinctrl-1 = <0x45>;
+6422:		twi@7084000 {
+6423:			pinctrl-names = "default\0sleep";
+6425:			pinctrl-0 = <0x66>;
+6434:			device_type = "s_twi1";
+6435:			compatible = "allwinner,sunxi-twi-v101";
+6436:			pinctrl-1 = <0x67>;
+6441:			twi_drv_used = <0x01>;
+6518:		twi@2517000 {
+6519:			pinctrl-names = "default\0sleep";
+6521:			pinctrl-0 = <0x239>;
+6529:			device_type = "twi7";
+6530:			compatible = "allwinner,sunxi-twi-v101";
+6531:			pinctrl-1 = <0x23a>;
+6536:			twi_drv_used = <0x01>;
+6553:		spi@7092000 {
+6571:		twi@2514000 {
+6579:			device_type = "twi4";
+6580:			compatible = "allwinner,sunxi-twi-v101";
+6588:			pinctrl-names = "active\0sleep";
+6610:		twi@2511000 {
+6618:			device_type = "twi1";
+6619:			compatible = "allwinner,sunxi-twi-v101";
+6634:			pinctrl-names = "default\0sleep";
+6636:			pinctrl-0 = <0x40>;
+6644:			pinctrl-1 = <0x41>;
+6659:		pinctrl@7025000 {
+6666:			compatible = "allwinner,sun60iw2-r-pinctrl";
+6673:			s_twi1@1 {
+6692:			s_twi2@0 {
+6693:				function = "s_twi2";
+6700:			s_twi0@1 {
+6712:			s_twi1@0 {
+6713:				function = "s_twi1";
+6726:			s_twi2@1 {
+6732:			s_twi0@0 {
+6733:				function = "s_twi0";
+6742:			pinctrl-names = "default\0sleep";
+6743:			pinctrl-0 = <0x3c>;
+6751:			pinctrl-1 = <0x3d>;
+6761:			pinctrl-names = "active\0sleep";
+6783:			pinctrl-names = "active\0sleep";
+6792:			pinctrl-names = "active\0sleep";
+7053:			pinctrl-names = "active\0sleep";
+7054:			pinctrl-0 = <0x84>;
+7056:			pinctrl-1 = <0x85>;
+7077:			pinctrl-names = "default\0sleep";
+7082:			pinctrl-0 = <0xdf 0xe0 0xe1>;
+7103:			pinctrl-1 = <0xe2>;
+7144:			pinctrl-names = "active\0sleep";
+7171:		twi3 = "/soc@3000000/twi@2513000";
+7172:		spi2 = "/soc@3000000/spi@2542000";
+7176:		twi1 = "/soc@3000000/twi@2511000";
+7177:		spi0 = "/soc@3000000/spi@2540000";
+7179:		twi14 = "/soc@3000000/twi@7084000";
+7181:		twi8 = "/soc@3000000/twi@2518000";
+7182:		twi12 = "/soc@3000000/twi@251C000";
+7184:		pwm1 = "/soc@3000000/pwm@2528000";
+7185:		pmu0 = "/soc@3000000/twi@7083000/pmu@36";
+7186:		twi6 = "/soc@3000000/twi@2516000";
+7187:		spi5 = "/soc@3000000/spi@7092000";
+7189:		twi10 = "/soc@3000000/twi@251A000";
+7190:		twi4 = "/soc@3000000/twi@2514000";
+7191:		spi3 = "/soc@3000000/spi@2543000";
+7196:		twi2 = "/soc@3000000/twi@2512000";
+7197:		spi1 = "/soc@3000000/spi@2541000";
+7199:		bat_supply = "/soc@3000000/twi@7083000/pmu@34/bat-power-supply";
+7201:		twi0 = "/soc@3000000/twi@2510000";
+7202:		twi15 = "/soc@3000000/twi@7085000";
+7205:		twi9 = "/soc@3000000/twi@2519000";
+7207:		twi13 = "/soc@3000000/twi@7083000";
+7209:		pwm2 = "/soc@3000000/pwm@7023000";
+7210:		twi7 = "/soc@3000000/twi@2517000";
+7212:		twi11 = "/soc@3000000/twi@251B000";
+7214:		pwm0 = "/soc@3000000/pwm@2527000";
+7215:		twi5 = "/soc@3000000/twi@2515000";
+7216:		spi4 = "/soc@3000000/spi@2544000";
+7589:		test_pins_a = "/soc@3000000/pinctrl@2000000/test_pins@0";
+7592:		dp_altmode_mux = "/soc@3000000/twi@7084000/et7304@4e/connector/ports/port@1/endpoint@1";
+7593:		sdc0_pins_g = "/soc@3000000/pinctrl@2000000/sdc0@6";
+7594:		s_twi1 = "/soc@3000000/twi@7084000";
+7595:		pinctrl_test = "/soc@3000000/pinctrl_test@2000000";
+7598:		mipia_pins_a = "/soc@3000000/pinctrl@2000000/mipia@0";
+7599:		i2s1_pins_b = "/soc@3000000/pinctrl@2000000/i2s1@1";
+7600:		uart5_pins_active = "/soc@3000000/pinctrl@2000000/uart5_pins@0";
+7602:		twi5_pins_default = "/soc@3000000/pinctrl@2000000/twi5@0";
+7605:		rgb1_24pins_a = "/soc@3000000/pinctrl@2000000/rgb1@0";
+7607:		dsi0_4lane_pins_a = "/soc@3000000/pinctrl@2000000/dsi0_4lane@0";
+7611:		uart1_pins_sleep = "/soc@3000000/pinctrl@2000000/uart1_pins@1";
+7614:		twi3 = "/soc@3000000/twi@2513000";
+7623:		reg_dldo2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo2";
+7624:		spi2 = "/soc@3000000/spi@2542000";
+7625:		uart3_pins_active = "/soc@3000000/pinctrl@2000000/uart3_pins@0";
+7627:		owa_pins_a = "/soc@3000000/pinctrl@2000000/owa@0";
+7631:		mipib_pins_a = "/soc@3000000/pinctrl@2000000/mipib@0";
+7634:		i2s2_pins_b = "/soc@3000000/pinctrl@2000000/i2s2@1";
+7637:		uart6_pins_sleep = "/soc@3000000/pinctrl@2000000/uart6_pins@1";
+7639:		i2s4_pins_d = "/soc@3000000/pinctrl@2000000/i2s4@3";
+7640:		ledc_pins_b = "/soc@3000000/pinctrl@2000000/ledc@1";
+7641:		reg_bldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/bldo1";
+7642:		reg_aldo6 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo6";
+7643:		twi2_pins_default = "/soc@3000000/pinctrl@2000000/twi2@0";
+7644:		s_pwm0_7_pins_sleep = "/soc@3000000/pinctrl@7025000/s_pwm0@1";
+7645:		uart1_pins_active = "/soc@3000000/pinctrl@2000000/uart1_pins@0";
+7657:		sdc0_pins_e = "/soc@3000000/pinctrl@2000000/sdc0@4";
+7664:		mipic_pins_a = "/soc@3000000/pinctrl@2000000/mipic@0";
+7666:		reg_eldo6 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/eldo6";
+7671:		twi1 = "/soc@3000000/twi@2511000";
+7675:		regulator1 = "/soc@3000000/twi@7083000/pmu@34/regulators@1";
+7676:		bat_power_supply = "/soc@3000000/twi@7083000/pmu@34/bat-power-supply";
+7677:		pwm1_9_pins_sleep = "/soc@3000000/pinctrl@2000000/pwm1@1";
+7678:		reg_cldo5 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/cldo5";
+7679:		s_twi0_pins_sleep = "/soc@3000000/pinctrl@7025000/s_twi0@1";
+7681:		spi0 = "/soc@3000000/spi@2540000";
+7683:		s_twi2_pins_default = "/soc@3000000/pinctrl@7025000/s_twi2@0";
+7685:		reg_dcdc8 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc8";
+7690:		i2s4_pins_b = "/soc@3000000/pinctrl@2000000/i2s4@1";
+7697:		reg_aldo4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo4";
+7702:		sdc0_pins_c = "/soc@3000000/pinctrl@2000000/sdc0@2";
+7705:		ncsi1_16bit_pins_a = "/soc@3000000/pinctrl@2000000/ncsi1_16bit@0";
+7712:		reg_eldo4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/eldo4";
+7713:		reg_dc1sw1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dc1sw1";
+7726:		lvds0_pins_a = "/soc@3000000/pinctrl@2000000/lvds0@0";
+7727:		reg_cldo3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/cldo3";
+7729:		sdc1_pins_c = "/soc@3000000/pinctrl@2000000/sdc1@2";
+7731:		reg_dcdc6 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc6";
+7733:		rgb0_24pins_b = "/soc@3000000/pinctrl@2000000/rgb0@1";
+7737:		usbc2_role_sw = "/soc@3000000/twi@7084000/et7304@4e/ports/port@0/endpoint@0";
+7740:		spi1_pins_default = "/soc@3000000/pinctrl@2000000/spi1@0\0";
+7742:		reg_aldo2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo2";
+7746:		gmac0_pins_sleep = "/soc@3000000/pinctrl@2000000/gmac0@1";
+7750:		sdc0_pins_a = "/soc@3000000/pinctrl@2000000/sdc0@0";
+7751:		lvds1_pins_a = "/soc@3000000/pinctrl@2000000/lvds1@0";
+7753:		pwm1_9_pins_active = "/soc@3000000/pinctrl@2000000/pwm1@0";
+7754:		twi8 = "/soc@3000000/twi@2518000";
+7756:		sdc2_pins_c = "/soc@3000000/pinctrl@2000000/sdc2@2";
+7758:		reg_eldo2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/eldo2";
+7764:		i2s0_pins_e = "/soc@3000000/pinctrl@2000000/i2s0@4";
+7774:		reg_cldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/cldo1";
+7775:		dsi1_4lane_pins_a = "/soc@3000000/pinctrl@2000000/dsi1_4lane@0";
+7776:		spi1_pins_sleep = "/soc@3000000/pinctrl@2000000/spi1@2\0";
+7777:		sdc1_pins_a = "/soc@3000000/pinctrl@2000000/sdc1@0";
+7779:		lvds2_pins_a = "/soc@3000000/pinctrl@2000000/lvds2@0";
+7780:		reg_dcdc4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc4";
+7783:		sdc3_pins_c = "/soc@3000000/pinctrl@2000000/sdc3@2";
+7787:		twi12 = "/soc@3000000/twi@251C000";
+7794:		twi11_pins_sleep = "/soc@3000000/pinctrl@2000000/twi11@1";
+7795:		i2s1_pins_e = "/soc@3000000/pinctrl@2000000/i2s1@4";
+7796:		twi2_pins_sleep = "/soc@3000000/pinctrl@2000000/twi2@1";
+7798:		r_spi = "/soc@3000000/spi@7092000";
+7800:		pwm1 = "/soc@3000000/pwm@2528000";
+7803:		pmu0 = "/soc@3000000/twi@7083000/pmu@36";
+7805:		twi6 = "/soc@3000000/twi@2516000";
+7806:		sdc2_pins_a = "/soc@3000000/pinctrl@2000000/sdc2@0";
+7807:		lvds3_pins_a = "/soc@3000000/pinctrl@2000000/lvds3@0";
+7809:		csi_mclk0_pins_a = "/soc@3000000/pinctrl@2000000/csi_mclk0@0";
+7812:		reg_dldo5 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo5";
+7816:		et7304 = "/soc@3000000/twi@7084000/et7304@4e";
+7817:		twi7_pins_sleep = "/soc@3000000/pinctrl@2000000/twi7@1\0";
+7821:		ncsi1_8bit_pins_b = "/soc@3000000/pinctrl@2000000/ncsi1_8bit@1";
+7822:		i2s0_pins_c = "/soc@3000000/pinctrl@2000000/i2s0@2";
+7824:		usbc2_orien_sw = "/soc@3000000/twi@7084000/et7304@4e/connector/ports/port@0/endpoint@0";
+7827:		i2s2_pins_e = "/soc@3000000/pinctrl@2000000/i2s2@4";
+7833:		reg_bldo4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/bldo4";
+7837:		reg_dcdc2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc2";
+7838:		uart2_pins_sleep = "/soc@3000000/pinctrl@2000000/uart2_pins@1";
+7839:		powerkey1 = "/soc@3000000/twi@7083000/pmu@36/powerkey@1";
+7841:		reg_rtcldo = "/soc@3000000/twi@7083000/pmu@36/regulators@0/rtcldo";
+7842:		pwm0_4_pins_active = "/soc@3000000/pinctrl@2000000/pwm0@0";
+7843:		sdc3_pins_a = "/soc@3000000/pinctrl@2000000/sdc3@0";
+7845:		test_pins_b = "/soc@3000000/pinctrl@2000000/test_pins@1";
+7847:		csi_mclk1_pins_a = "/soc@3000000/pinctrl@2000000/csi_mclk1@0";
+7848:		twi10 = "/soc@3000000/twi@251A000";
+7849:		s_twi2 = "/soc@3000000/twi@7085000";
+7850:		twi0_pins_default = "/soc@3000000/pinctrl@2000000/twi0@0";
+7853:		mipia_pins_b = "/soc@3000000/pinctrl@2000000/mipia@1";
+7855:		reg_drivevbus = "/soc@3000000/twi@7083000/pmu@34/regulators@1/drivevbus";
+7856:		i2s1_pins_c = "/soc@3000000/pinctrl@2000000/i2s1@2";
+7857:		rgb1_24pins_b = "/soc@3000000/pinctrl@2000000/rgb1@1";
+7860:		dsi0_4lane_pins_b = "/soc@3000000/pinctrl@2000000/dsi0_4lane@1";
+7862:		uart7_pins_sleep = "/soc@3000000/pinctrl@2000000/uart7_pins@1";
+7864:		ncsi0_8bit_pins_a = "/soc@3000000/pinctrl@2000000/ncsi0_8bit@0";
+7868:		twi4 = "/soc@3000000/twi@2514000";
+7869:		s_irrx_pins_default = "/soc@3000000/pinctrl@7025000/s_irrx@0";
+7871:		spi1_pins_cs = "/soc@3000000/pinctrl@2000000/spi1@1\0";
+7873:		reg_dldo3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo3";
+7874:		uart6_pins_active = "/soc@3000000/pinctrl@2000000/uart6_pins@0";
+7875:		csi_mclk2_pins_a = "/soc@3000000/pinctrl@2000000/csi_mclk2@0";
+7876:		spi3 = "/soc@3000000/spi@2543000";
+7880:		owa_pins_b = "/soc@3000000/pinctrl@2000000/owa@1";
+7881:		i2s0_pins_a = "/soc@3000000/pinctrl@2000000/i2s0@0";
+7883:		mipib_pins_b = "/soc@3000000/pinctrl@2000000/mipib@1";
+7886:		i2s2_pins_c = "/soc@3000000/pinctrl@2000000/i2s2@2";
+7890:		usb_con = "/soc@3000000/twi@7084000/et7304@4e/connector";
+7891:		s_twi0_pins_default = "/soc@3000000/pinctrl@7025000/s_twi0@0";
+7893:		luckfox_gt911 = "/soc@3000000/twi@2517000/gt911@5d\0";
+7895:		reg_bldo2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/bldo2";
+7905:		sdc0_pins_f = "/soc@3000000/pinctrl@2000000/sdc0@5";
+7906:		s_twi1_pins_sleep = "/soc@3000000/pinctrl@7025000/s_twi1@1";
+7907:		s_twi0 = "/soc@3000000/twi@7083000";
+7914:		twi0_pins_sleep = "/soc@3000000/pinctrl@2000000/twi0@1";
+7918:		i2s1_pins_a = "/soc@3000000/pinctrl@2000000/i2s1@0";
+7919:		mipic_pins_b = "/soc@3000000/pinctrl@2000000/mipic@1";
+7921:		uart2_pins_active = "/soc@3000000/pinctrl@2000000/uart2_pins@0";
+7928:		twi2 = "/soc@3000000/twi@2512000";
+7932:		reg_dldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo1";
+7933:		twi5_pins_sleep = "/soc@3000000/pinctrl@2000000/twi5@1";
+7935:		spi1 = "/soc@3000000/spi@2541000";
+7938:		uart0_pins_active = "/soc@3000000/pinctrl@2000000/uart0_pins@0";
+7939:		reg_dcdc9 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc9";
+7942:		twi11_pins_default = "/soc@3000000/pinctrl@2000000/twi11@0";
+7950:		i2s4_pins_c = "/soc@3000000/pinctrl@2000000/i2s4@2";
+7954:		ledc_pins_a = "/soc@3000000/pinctrl@2000000/ledc@0";
+7956:		uart0_pins_sleep = "/soc@3000000/pinctrl@2000000/uart0_pins@1";
+7959:		reg_aldo5 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo5";
+7960:		s_pwm0_7_pins_active = "/soc@3000000/pinctrl@7025000/s_pwm0@0";
+7965:		twi7_pins_default = "/soc@3000000/pinctrl@2000000/twi7@0\0";
+7967:		sdc0_pins_d = "/soc@3000000/pinctrl@2000000/sdc0@3";
+7972:		ncsi1_16bit_pins_b = "/soc@3000000/pinctrl@2000000/ncsi1_16bit@1";
+7975:		reg_eldo5 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/eldo5";
+7976:		uart5_pins_sleep = "/soc@3000000/pinctrl@2000000/uart5_pins@1";
+7978:		reg_dc1sw2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dc1sw2";
+7984:		twi0 = "/soc@3000000/twi@2510000";
+7990:		regulator0 = "/soc@3000000/twi@7083000/pmu@36/regulators@0";
+7993:		lvds0_pins_b = "/soc@3000000/pinctrl@2000000/lvds0@1";
+7994:		reg_cldo4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/cldo4";
+7997:		reg_dcdc7 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc7";
+8003:		i2s4_pins_a = "/soc@3000000/pinctrl@2000000/i2s4@0";
+8006:		reg_aldo3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo3";
+8010:		pwm1_8_pins_sleep = "/soc@3000000/pinctrl@2000000/pwm1@1";
+8016:		sdc0_pins_b = "/soc@3000000/pinctrl@2000000/sdc0@1";
+8017:		lvds1_pins_b = "/soc@3000000/pinctrl@2000000/lvds1@1";
+8020:		twi9 = "/soc@3000000/twi@2519000";
+8022:		sdc2_pins_d = "/soc@3000000/pinctrl@2000000/sdc2@3";
+8025:		reg_eldo3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/eldo3";
+8027:		r_pio = "/soc@3000000/pinctrl@7025000";
+8031:		i2s0_pins_f = "/soc@3000000/pinctrl@2000000/i2s0@5";
+8040:		reg_cldo2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/cldo2";
+8041:		dsi1_4lane_pins_b = "/soc@3000000/pinctrl@2000000/dsi1_4lane@1";
+8042:		pwm0_4_pins_sleep = "/soc@3000000/pinctrl@2000000/pwm0@1";
+8044:		sdc1_pins_b = "/soc@3000000/pinctrl@2000000/sdc1@1";
+8045:		lvds2_pins_b = "/soc@3000000/pinctrl@2000000/lvds2@1";
+8047:		reg_dcdc5 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc5";
+8049:		sdc3_pins_d = "/soc@3000000/pinctrl@2000000/sdc3@3";
+8050:		s_pwm0 = "/soc@3000000/pwm@7023000";
+8052:		rgb0_24pins_a = "/soc@3000000/pinctrl@2000000/rgb0@0";
+8055:		pwm1_8_pins_active = "/soc@3000000/pinctrl@2000000/pwm1@0";
+8058:		gmac0_pins_default = "/soc@3000000/pinctrl@2000000/gmac0@0";
+8060:		reg_aldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo1";
+8062:		i2s1_pins_f = "/soc@3000000/pinctrl@2000000/i2s1@5";
+8064:		s_twi1_pins_default = "/soc@3000000/pinctrl@7025000/s_twi1@0";
+8067:		pmu1 = "/soc@3000000/twi@7083000/pmu@34";
+8069:		twi7 = "/soc@3000000/twi@2517000";
+8070:		sdc2_pins_b = "/soc@3000000/pinctrl@2000000/sdc2@1";
+8071:		lvds3_pins_b = "/soc@3000000/pinctrl@2000000/lvds3@1";
+8072:		pwm1_6_pins_active = "/soc@3000000/pinctrl@2000000/pwm6@0";
+8073:		uart3_pins_sleep = "/soc@3000000/pinctrl@2000000/uart3_pins@1";
+8075:		pio = "/soc@3000000/pinctrl@2000000";
+8076:		csi_mclk0_pins_b = "/soc@3000000/pinctrl@2000000/csi_mclk0@1";
+8078:		reg_eldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/eldo1";
+8079:		reg_dldo6 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo6";
+8083:		i2s0_pins_d = "/soc@3000000/pinctrl@2000000/i2s0@3";
+8089:		i2s2_pins_f = "/soc@3000000/pinctrl@2000000/i2s2@5";
+8093:		reg_bldo5 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/bldo5";
+8098:		reg_dcdc3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc3";
+8100:		sdc3_pins_b = "/soc@3000000/pinctrl@2000000/sdc3@1";
+8104:		csi_mclk1_pins_b = "/soc@3000000/pinctrl@2000000/csi_mclk1@1";
+8107:		twi11 = "/soc@3000000/twi@251B000";
+8111:		i2s1_pins_d = "/soc@3000000/pinctrl@2000000/i2s1@3";
+8112:		pwm1_6_pins_sleep = "/soc@3000000/pinctrl@2000000/pwm6@1";
+8115:		spi0_pins_cs = "/soc@3000000/pinctrl@2000000/spi0@1";
+8118:		pwm0 = "/soc@3000000/pwm@2527000";
+8119:		ncsi0_8bit_pins_b = "/soc@3000000/pinctrl@2000000/ncsi0_8bit@1";
+8120:		usb_power_supply = "/soc@3000000/twi@7083000/pmu@34/usb_power_supply";
+8121:		spi0_pins_sleep = "/soc@3000000/pinctrl@2000000/spi0@2";
+8126:		twi5 = "/soc@3000000/twi@2515000";
+8129:		s_irrx_pins_sleep = "/soc@3000000/pinctrl@7025000/s_irrx@1";
+8133:		reg_dldo4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo4";
+8134:		csi_mclk2_pins_b = "/soc@3000000/pinctrl@2000000/csi_mclk2@1";
+8136:		spi4 = "/soc@3000000/spi@2544000";
+8137:		spi0_pins_default = "/soc@3000000/pinctrl@2000000/spi0@0";
+8140:		s_twi2_pins_sleep = "/soc@3000000/pinctrl@7025000/s_twi2@1";
+8142:		ncsi1_8bit_pins_a = "/soc@3000000/pinctrl@2000000/ncsi1_8bit@0";
+8143:		i2s0_pins_b = "/soc@3000000/pinctrl@2000000/i2s0@1";
+8148:		i2s2_pins_d = "/soc@3000000/pinctrl@2000000/i2s2@3";
+8150:		i2s4_pins_f = "/soc@3000000/pinctrl@2000000/i2s4@5";
+8151:		reg_bldo3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/bldo3";
+8153:		uart7_pins_active = "/soc@3000000/pinctrl@2000000/uart7_pins@0";
+8154:		reg_dcdc1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc1";
+8155:		powerkey0 = "/soc@3000000/twi@7083000/pmu@34/powerkey@0";

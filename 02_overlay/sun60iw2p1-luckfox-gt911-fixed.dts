@@ -1,0 +1,42 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+	metadata {
+		title = "Luckfox 3.5 GT911 touch FIXED IRQ (TWI7 Pin3/5, INT/RST Pin7/11)";
+		compatible = "radxa,cubie-a7a",
+			     "radxa,cubie-a7z",
+			     "radxa,cubie-a7s";
+		category = "display";
+		exclusive = "twi7", "PJ22", "PJ23", "PB0", "PB1";
+		description = "GT911 on TWI7. Requires sun60iw2p1-twi7.dtbo first. PB0=Pin7 INT, PB1=Pin11 RST.";
+	};
+
+	fragment@0 {
+		target = <&twi7>;
+
+		__overlay__ {
+			luckfox_gt911: gt911@5d {
+				compatible = "goodix,gt911";
+				reg = <0x5d>;
+
+				/*
+				 * Allwinner GPIO interrupt specifier:
+				 *   <bank pin trigger>
+				 * PB0 falling edge = <1 0 2>.
+				 */
+				interrupt-parent = <&pio>;
+				interrupts = <1 0 2>;
+
+				/* GPIO_ACTIVE_LOW = 1. */
+				irq-gpios = <&pio 1 0 1>;
+				reset-gpios = <&pio 1 1 1>;
+
+				touchscreen-size-x = <320>;
+				touchscreen-size-y = <480>;
+
+				status = "okay";
+			};
+		};
+	};
+};

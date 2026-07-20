@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# C build output
+03_userspace/c_test/st7796s_test
+*.o
+
+# Generated device-tree binaries/check files
+*.dtbo
+*.check.dts
+
+# Generated packages
+04_packages/
+*.deb
+
+# Runtime logs
+05_logs/
+*.log
+
+# Backup archives
+backup/
+*.tar
+*.tar.gz
+*.zip
+
+# Vendor prebuilt kernel modules
+03_userspace/vebdor-demo/Luckfox-st7796s/**/*.ko
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

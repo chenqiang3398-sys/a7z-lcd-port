@@ -1,0 +1,6 @@
+NAME        FSTYPE FSVER LABEL  UUID                                 FSAVAIL FSUSE% MOUNTPOINT
+mmcblk0                                                                             
+├─mmcblk0p1 vfat   FAT16 config A7A8-C9FB                              15.6M     2% /config
+├─mmcblk0p2 vfat   FAT16 efi    A7A9-19D5                             299.8M     0% /boot/efi
+└─mmcblk0p3 ext4   1.0   rootfs 2a1371bc-7ff5-43a2-a3f9-7778b6d70186     20G    25% /
+zram0                                                                               [SWAP]

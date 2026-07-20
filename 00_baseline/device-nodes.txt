@@ -1,0 +1,22 @@
+===== SPI =====
+ls: cannot access '/dev/spidev*': No such file or directory
+===== I2C =====
+crw-rw---- 1 root i2c 89, 13 Apr 13 07:18 /dev/i2c-13
+crw-rw---- 1 root i2c 89, 14 Apr 13 07:18 /dev/i2c-14
+crw-rw---- 1 root i2c 89, 20 Apr 13 07:18 /dev/i2c-20
+crw-rw---- 1 root i2c 89,  7 Apr 13 07:18 /dev/i2c-7
+i2c-20	i2c       	SUNXI HDMI                      	I2C adapter
+i2c-13	i2c       	SUNXI TWI(0x0000000007083000)   	I2C adapter
+i2c-7	i2c       	SUNXI TWI(0x0000000002517000)   	I2C adapter
+i2c-14	i2c       	SUNXI TWI(0x0000000007084000)   	I2C adapter
+===== GPIO =====
+crw-rw---- 1 root gpio 254, 0 Apr 13 07:18 /dev/gpiochip0
+crw-rw---- 1 root gpio 254, 1 Apr 13 07:18 /dev/gpiochip1
+===== DRM =====
+total 0
+drwxr-xr-x  2 root root        100 Apr 13 07:18 by-path
+crw-rw----+ 1 root video  226,   0 Jul 17 07:35 card0
+crw-rw----+ 1 root video  226,   1 Apr 13 07:18 card1
+crw-rw----+ 1 root render 226, 128 Apr 13 07:18 renderD128
+===== FRAMEBUFFER =====
+crw-rw---- 1 root video 29, 0 Apr 13 07:18 /dev/fb0

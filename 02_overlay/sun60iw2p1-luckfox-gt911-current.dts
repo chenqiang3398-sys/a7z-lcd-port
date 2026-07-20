@@ -1,0 +1,36 @@
+/dts-v1/;
+
+/ {
+
+	metadata {
+		title = "Luckfox 3.5 GT911 touch (TWI7 Pin3/5, INT/RST Pin7/11)";
+		compatible = "radxa,cubie-a7a\0radxa,cubie-a7z\0radxa,cubie-a7s";
+		category = "display";
+		exclusive = "twi7\0PJ22\0PJ23\0PB0\0PB1";
+		description = "GT911 on TWI7. Requires sun60iw2p1-twi7.dtbo applied first (PJ22/PJ23 + pull-ups). PB0=Pin7 INT, PB1=Pin11 RST (see Radxa gpioinfo PIN_*).";
+	};
+
+	fragment@0 {
+		target = <0xffffffff>;
+
+		__overlay__ {
+
+			gt911@5d {
+				compatible = "goodix,gt911";
+				reg = <0x5d>;
+				irq-gpios = <0xffffffff 0x01 0x00 0x01>;
+				reset-gpios = <0xffffffff 0x01 0x01 0x01>;
+				phandle = <0x01>;
+			};
+		};
+	};
+
+	__symbols__ {
+		luckfox_gt911 = "/fragment@0/__overlay__/gt911@5d";
+	};
+
+	__fixups__ {
+		twi7 = "/fragment@0:target:0";
+		pio = "/fragment@0/__overlay__/gt911@5d:irq-gpios:0\0/fragment@0/__overlay__/gt911@5d:reset-gpios:0";
+	};
+};

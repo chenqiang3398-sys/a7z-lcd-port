@@ -1,0 +1,275 @@
+4335-				function = "mcsi2";
+4336-				pins = "PE9";
+4337-				drive-strength = <0x14>;
+4338-				phandle = <0x9d>;
+4339-			};
+4340-
+4341-			lvds1@1 {
+4342-				function = "gpio_in";
+4343:				pins = "PD10\0PD11\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19";
+4344-				phandle = <0x135>;
+4345-			};
+4346-
+4347-			i2s1@5 {
+4348-				function = "io_disabled";
+4349-				pins = "PG10\0PG11\0PG12\0PG13\0PG14";
+4350-				bias-disable;
+4351-				allwinner,drive = <0x01>;
+--
+4353-			};
+4354-
+4355-			twi5@1 {
+4356-				function = "gpio_in";
+4357-				pins = "PI11\0PI12";
+4358-				phandle = <0x143>;
+4359-			};
+4360-
+4361:			spi1@2 {
+4362-				function = "gpio_in";
+4363:				pins = "PD11\0PD12\0PD13\0PD10";
+4364-				drive-strength = <0x0a>;
+4365-				phandle = <0x238>;
+4366-			};
+4367-
+4368-			pwm1@0 {
+4369-				function = "pwm1_9";
+4370-				pins = "PJ27";
+4371-				drive-strength = <0x0a>;
+--
+4407-				drive-strength = <0x1e>;
+4408-				phandle = <0xea>;
+4409-				bias-pull-up;
+4410-				power-source = <0x708>;
+4411-			};
+4412-
+4413-			rgb0@1 {
+4414-				function = "gpio_in";
+4415:				pins = "PG0\0PG1\0PD0\0PD1\0PD2\0PD3\0PD4\0PD5\0PG2\0PG3\0PD6\0PD7\0PD8\0PD9\0PD10\0PD11\0PG4\0PG5\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19\0PD20\0PD21";
+4416-				phandle = <0x13b>;
+4417-			};
+4418-
+4419-			twi0@0 {
+4420-				function = "twi0";
+4421-				pins = "PD22\0PD23";
+4422-				drive-strength = <0x0a>;
+4423-				phandle = <0x13e>;
+--
+4463-
+4464-			uart1_pins@1 {
+4465-				function = "io_disabled";
+4466-				pins = "PG6\0PG7\0PG8\0PG9";
+4467-				drive-strength = <0x0a>;
+4468-				phandle = <0x3b>;
+4469-			};
+4470-
+4471:			spi1@0 {
+4472:				function = "spi1";
+4473:				pins = "PD11\0PD12\0PD13";
+4474-				drive-strength = <0x0a>;
+4475-				phandle = <0x236>;
+4476-			};
+4477-
+4478-			dsi0_4lane@0 {
+4479-				function = "dsi0";
+4480-				pins = "PD0\0PD1\0PD2\0PD3\0PD4\0PD5\0PD6\0PD7\0PD8\0PD9";
+4481-				drive-strength = <0x1e>;
+--
+4493-				function = "ncsi0";
+4494-				pins = "PE0\0PE1\0PE2\0PE3\0PE4\0PE6\0PE7\0PE8\0PE9\0PE10";
+4495-				drive-strength = <0x14>;
+4496-				phandle = <0x9f>;
+4497-			};
+4498-
+4499-			dsi1_4lane@1 {
+4500-				function = "io_disabled";
+4501:				pins = "PD10\0PD11\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19";
+4502-				bias-disable;
+4503-				phandle = <0x131>;
+4504-			};
+4505-
+4506-			uart2_pins@1 {
+4507-				function = "io_disabled";
+4508-				pins = "PB0\0PB1\0PB2\0PB3";
+4509-				drive-strength = <0x0a>;
+--
+4806-			ledc@1 {
+4807-				function = "gpio_in";
+4808-				pins = "PE4";
+4809-				phandle = <0x166>;
+4810-			};
+4811-
+4812-			lvds1@0 {
+4813-				function = "lvds1";
+4814:				pins = "PD10\0PD11\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19";
+4815-				drive-strength = <0x1e>;
+4816-				phandle = <0x134>;
+4817-			};
+4818-
+4819-			i2s1@4 {
+4820-				function = "i2s1_dout1";
+4821-				pins = "PG14";
+4822-				bias-disable;
+--
+4827-			twi5@0 {
+4828-				function = "twi5";
+4829-				pins = "PI11\0PI12";
+4830-				drive-strength = <0x0a>;
+4831-				phandle = <0x142>;
+4832-				bias-pull-up;
+4833-			};
+4834-
+4835:			spi1@1 {
+4836:				function = "spi1";
+4837:				pins = "PD10";
+4838-				drive-strength = <0x0a>;
+4839-				phandle = <0x237>;
+4840-				bias-pull-up;
+4841-			};
+4842-
+4843-			dsi0_4lane@1 {
+4844-				function = "io_disabled";
+4845-				pins = "PD0\0PD1\0PD2\0PD3\0PD4\0PD5\0PD6\0PD7\0PD8\0PD9";
+--
+4873-				drive-strength = <0x1e>;
+4874-				phandle = <0xe8>;
+4875-				bias-pull-up;
+4876-				power-source = <0xce4>;
+4877-			};
+4878-
+4879-			rgb0@0 {
+4880-				function = "lcd0";
+4881:				pins = "PG0\0PG1\0PD0\0PD1\0PD2\0PD3\0PD4\0PD5\0PG2\0PG3\0PD6\0PD7\0PD8\0PD9\0PD10\0PD11\0PG4\0PG5\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19\0PD20\0PD21";
+4882-				drive-strength = <0x0a>;
+4883-				phandle = <0x13a>;
+4884-			};
+4885-
+4886-			gmac0@0 {
+4887-				function = "rgmii0";
+4888-				pins = "PH0\0PH1\0PH2\0PH3\0PH4\0PH5\0PH6\0PH7\0PH8\0PH9\0PH10\0PH11\0PH12\0PH13\0PH14\0PH15";
+4889-				allwinner,drive = <0x01>;
+--
+4924-				function = "mcsic";
+4925-				pins = "PK20\0PK21\0PK22\0PK23\0PK24\0PK25";
+4926-				drive-strength = <0x0a>;
+4927-				phandle = <0xa7>;
+4928-			};
+4929-
+4930-			dsi1_4lane@0 {
+4931-				function = "dsi1";
+4932:				pins = "PD10\0PD11\0PD12\0PD13\0PD14\0PD15\0PD16\0PD17\0PD18\0PD19";
+4933-				drive-strength = <0x1e>;
+4934-				bias-disable;
+4935-				phandle = <0x130>;
+4936-			};
+4937-
+4938-			lvds2@1 {
+4939-				function = "gpio_in";
+4940-				pins = "PJ0\0PJ1\0PJ2\0PJ3\0PJ4\0PJ5\0PJ6\0PJ7\0PJ8\0PJ9";
+--
+5145-			sunxi,spi-num-cs = <0x01>;
+5146-			sunxi,spi-bus-mode = <0x01>;
+5147-			resets = <0x12 0x3e>;
+5148-			interrupts = <0x00 0x19 0x04>;
+5149-			clocks = <0x12 0x08 0x12 0xb0 0x12 0xb1>;
+5150-			#size-cells = <0x00>;
+5151-			clock-frequency = <0x2faf080>;
+5152-			dma-names = "tx\0rx";
+5153:			device_type = "spi1";
+5154-			compatible = "allwinner,sunxi-spi-v1.4";
+5155-			pinctrl-1 = <0x238>;
+5156-			status = "okay";
+5157-			reg = <0x00 0x2541000 0x00 0x1000>;
+5158-			phandle = <0x1f8>;
+5159-			dmas = <0x39 0x18 0x39 0x18>;
+5160-
+5161-			luckfox35@0 {
+--
+7189-		twi10 = "/soc@3000000/twi@251A000";
+7190-		twi4 = "/soc@3000000/twi@2514000";
+7191-		spi3 = "/soc@3000000/spi@2543000";
+7192-		serial8 = "/soc@3000000/uart@7081000";
+7193-		phy_switcher = "/phy_switcher@10";
+7194-		gpadc0 = "/soc@3000000/gpadc@2521000";
+7195-		ir2 = "/soc@3000000/irtx@2525000";
+7196-		twi2 = "/soc@3000000/twi@2512000";
+7197:		spi1 = "/soc@3000000/spi@2541000";
+7198-		serial6 = "/soc@3000000/uart@2506000";
+7199-		bat_supply = "/soc@3000000/twi@7083000/pmu@34/bat-power-supply";
+7200-		ir0 = "/soc@3000000/irrx@2526000";
+7201-		twi0 = "/soc@3000000/twi@2510000";
+7202-		twi15 = "/soc@3000000/twi@7085000";
+7203-		serial4 = "/soc@3000000/uart@2504000";
+7204-		mmc0 = "/soc@3000000/sdmmc@4020000";
+7205-		twi9 = "/soc@3000000/twi@2519000";
+--
+7732-		scaler02 = "/soc@3000000/vind@5800800/scaler@590fff8";
+7733-		rgb0_24pins_b = "/soc@3000000/pinctrl@2000000/rgb0@1";
+7734-		ddr_crit = "/thermal-zones/ddr_thermal_zone/trips/ddr_crit@0";
+7735-		dma = "/soc@3000000/dma-controller@4601000";
+7736-		dcxo24M = "/dcxo24M_clk";
+7737-		usbc2_role_sw = "/soc@3000000/twi@7084000/et7304@4e/ports/port@0/endpoint@0";
+7738-		i2s3_codec = "/soc@3000000/i2s3_mach/soundcard-mach,codec";
+7739-		combo1_pcie = "/soc@3000000/serdes@6c00000/combo-phy1@6c02000/combo1-pcie-phy";
+7740:		spi1_pins_default = "/soc@3000000/pinctrl@2000000/spi1@0\0";
+7741-		scaler30 = "/soc@3000000/vind@5800800/scaler@5910c00";
+7742-		reg_aldo2 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/aldo2";
+7743-		edp0 = "/soc@3000000/edp0@5720000";
+7744-		ddr_trips = "/thermal-zones/ddr_thermal_zone/trips";
+7745-		pd_de_sys_test = "/soc@3000000/pd_de_sys_test@0";
+7746-		gmac0_pins_sleep = "/soc@3000000/pinctrl@2000000/gmac0@1";
+7747-		ccu = "/soc@3000000/ccu@2002000";
+7748-		pwm1_1 = "/soc@3000000/pwm1@2528011";
+--
+7768-		gmac_stmmac_axi_setup = "/soc@3000000/stmmac-axi-config";
+7769-		scaler10 = "/soc@3000000/vind@5800800/scaler@5910400";
+7770-		i2s3_mach = "/soc@3000000/i2s3_mach";
+7771-		uart2 = "/soc@3000000/uart@2502000";
+7772-		dmic_mach = "/soc@3000000/dmic_mach";
+7773-		u2phy = "/soc@3000000/phy@6b00000";
+7774-		reg_cldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/cldo1";
+7775-		dsi1_4lane_pins_a = "/soc@3000000/pinctrl@2000000/dsi1_4lane@0";
+7776:		spi1_pins_sleep = "/soc@3000000/pinctrl@2000000/spi1@2\0";
+7777-		sdc1_pins_a = "/soc@3000000/pinctrl@2000000/sdc1@0";
+7778-		cpul_overshot = "/thermal-zones/cpul_idle_zone/trips/trip-point@1";
+7779-		lvds2_pins_a = "/soc@3000000/pinctrl@2000000/lvds2@0";
+7780-		reg_dcdc4 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc4";
+7781-		pd_vi_test = "/soc@3000000/pd_vi_test@0";
+7782-		soc = "/soc@3000000";
+7783-		sdc3_pins_c = "/soc@3000000/pinctrl@2000000/sdc3@2";
+7784-		xhci2 = "/soc@3000000/usbc2@12/xhci2-controller@6a00000";
+--
+7863-		tcon3_out = "/soc@3000000/tcon3@5730000/ports/port@1";
+7864-		ncsi0_8bit_pins_a = "/soc@3000000/pinctrl@2000000/ncsi0_8bit@0";
+7865-		i2s2_mach = "/soc@3000000/i2s2_mach";
+7866-		vinc20 = "/soc@3000000/vind@5800800/vinc@5832000";
+7867-		dlcd1 = "/soc@3000000/tcon1@5502000";
+7868-		twi4 = "/soc@3000000/twi@2514000";
+7869-		s_irrx_pins_default = "/soc@3000000/pinctrl@7025000/s_irrx@0";
+7870-		wakeupgen = "/interrupt-controller@0";
+7871:		spi1_pins_cs = "/soc@3000000/pinctrl@2000000/spi1@1\0";
+7872-		pwm0_3 = "/soc@3000000/pwm0@2527013";
+7873-		reg_dldo3 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo3";
+7874-		uart6_pins_active = "/soc@3000000/pinctrl@2000000/uart6_pins@0";
+7875-		csi_mclk2_pins_a = "/soc@3000000/pinctrl@2000000/csi_mclk2@0";
+7876-		spi3 = "/soc@3000000/spi@2543000";
+7877-		irtx = "/soc@3000000/irtx@2525000";
+7878-		s_pwm0_4 = "/soc@3000000/s_pwm0@7023014";
+7879-		rgb0_in = "/soc@3000000/rgb0@0001000/ports/port@0";
+--
+7927-		dmic_plat = "/soc@3000000/dmic_plat@2531000";
+7928-		twi2 = "/soc@3000000/twi@2512000";
+7929-		uart7 = "/soc@3000000/uart@7080000";
+7930-		npu_crit = "/thermal-zones/npu_thermal_zone/trips/npu_crit@0";
+7931-		pwm0_1 = "/soc@3000000/pwm0@2527011";
+7932-		reg_dldo1 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dldo1";
+7933-		twi5_pins_sleep = "/soc@3000000/pinctrl@2000000/twi5@1";
+7934-		isp20 = "/soc@3000000/vind@5800800/isp@5";
+7935:		spi1 = "/soc@3000000/spi@2541000";
+7936-		s_pwm0_2 = "/soc@3000000/s_pwm0@7023012";
+7937-		lvds1 = "/soc@3000000/lvds1@0001000";
+7938-		uart0_pins_active = "/soc@3000000/pinctrl@2000000/uart0_pins@0";
+7939-		reg_dcdc9 = "/soc@3000000/twi@7083000/pmu@36/regulators@0/dcdc9";
+7940-		dsi0 = "/soc@3000000/dsi0@5506000";
+7941-		disp0_out_tcon1 = "/soc@3000000/de@5000000/ports/port@0/endpoint@1";
+7942-		twi11_pins_default = "/soc@3000000/pinctrl@2000000/twi11@0";
+7943-		actuator0 = "/soc@3000000/vind@5800800/actuator@2108180";

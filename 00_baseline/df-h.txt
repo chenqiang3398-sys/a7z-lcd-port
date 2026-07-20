@@ -1,0 +1,10 @@
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           391M  1.3M  390M   1% /run
+/dev/mmcblk0p3   29G  7.1G   21G  26% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/mmcblk0p1   16M  406K   16M   3% /config
+/dev/mmcblk0p2  300M     0  300M   0% /boot/efi
+tmpfs           391M   60K  391M   1% /run/user/112
+tmpfs           391M   60K  391M   1% /run/user/1000

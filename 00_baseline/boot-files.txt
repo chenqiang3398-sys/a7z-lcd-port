@@ -1,0 +1,8 @@
+/boot/dtbo/sun60iw2p1-luckfox-35ctp-spi1.dtbo
+/boot/dtbo/sun60iw2p1-luckfox-gt911.dtbo
+/boot/dtbo/sun60iw2p1-spi1-spidev.dtbo
+/boot/dtbo/sun60iw2p1-twi7.dtbo
+/boot/extlinux/extlinux.conf
+/boot/initrd.img-5.15.147-21-a733
+/boot/uEnv.txt
+/boot/vmlinuz-5.15.147-21-a733
